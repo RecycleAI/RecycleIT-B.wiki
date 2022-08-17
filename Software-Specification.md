@@ -13,9 +13,11 @@ The following features are essential in the software:<br/>
 3.1.1. We need to classify different colors of glass and plastic.<br/>
 3.1.2. We need to distinguish different types of plastic.<br/>
 3.2. The operational accuracy of the classification process should not be lower than 95%.<br/>
+3.2.1. The minimum precision of PET classification process should be 98%.<br/>
 3.3. We need to classify objects at least with the rate of 10 Hz.<br/>
 3.4. We need to separate other unexpected objects.<br/>
 
 # 4. Limitations and restrictions
 The project has the following limitations:<br/>
 4.1. We only have 12 week to have the first prototype.<br/>
+4.2. We do not have an integrated dataset for waste in Iran. <br/>
