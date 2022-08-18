@@ -4,11 +4,10 @@
 Software Requirements describes all the functional and non-functional requirements. It contains functionality, interfaces, and, performance requirements of the software. Also, it contains quality attributes and design constraints of the software.
 
 ## 1.2. Scope
-The scope of this document is as follows:
-
-**1.2.1** Defines all of the software requirements arising from special characteristic of the project.
-**1.2.2** Will not describe any design or implementation details. These details will be described in the design phase of the project.
-**1.2.3** Will not impose additional constraints on the software.
+The scope of this document is as follows:<br/>
+- **1.2.1** This document defines all of the software requirements arising from special characteristic of the project.
+- **1.2.2** Will not describe any design or implementation details. These details will be described in the design phase of the project.
+- **1.2.3** Will not impose additional constraints on the software.
 
 ## 1.3. Definitions
 
