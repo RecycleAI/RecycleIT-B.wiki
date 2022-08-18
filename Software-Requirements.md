@@ -24,8 +24,8 @@ The scope of this document is as follows:<br/>
 
 ## 3.3. Non-Functional requirements
 ## 3.4. Performance requirements
-**3.4.1** We want at least 95% accuracy for all type of classification.
-**3.4.2** It should also have at least 98% precision on PET type.
+- **3.4.1** We want at least 95% accuracy for all type of classification.
+- **3.4.2** It should also have at least 98% precision on PET type.
 
 ## 3.5. Design constraints
 ## 3.6. Software system attributes
