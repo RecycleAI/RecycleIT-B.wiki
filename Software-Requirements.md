@@ -19,6 +19,8 @@ The scope of this document is as follows:<br/>
 
 ![](https://github.com/zohrehRezaei/RecycleIT-A/blob/patch-1/wiki_images/diagram.png)
 ## 2.2 User characteristics
+- **2.2.1.** The user of the software is a technical operator who monitors classification process by getting general reports.
+
 ## 2.3 Constraints
 ## 2.4 Assumptions and dependencies
 
