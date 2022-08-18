@@ -1,7 +1,15 @@
-# 1. Introdicton 
+# 1. Introduction 
 
 ## 1.1. Purpose
+Software Requirements describes all the functional and non-functional requirements. It contains functionality, interfaces, and, performance requirements of the software. Also, it contains quality attributes and design constraints of the software.
+
 ## 1.2. Scope
+The scope of this document is as follows:
+
+**1.2.1** Defines all of the software requirements arising from special characteristic of the project.
+**1.2.2** Will not describe any design or implementation details. These details will be described in the design phase of the project.
+**1.2.3** Will not impose additional constraints on the software.
+
 ## 1.3. Definitions
 
 # 2. Overall description
@@ -17,6 +25,9 @@
 
 ## 3.3. Non-Functional requirements
 ## 3.4. Performance requirements
+**3.4.1** We want at least 95% accuracy for all type of classification.
+**3.4.2** It should also have at least 98% precision on PET type.
+
 ## 3.5. Design constraints
 ## 3.6. Software system attributes
 ## 3.7. Other requirements
