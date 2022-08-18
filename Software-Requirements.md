@@ -15,7 +15,7 @@ The scope of this document is as follows:<br/>
 ## 2.1 Product perspective
 - **2.1.1.** **RecycleIT-B** is an independent software.
 - **2.1.2.** The software must be able to interact with the camera at the beginning of the line. it should be able to process different image formats.   
-- **2.1.3.** The software detects object's center of mass and sends it to the robot at the end of the line. 
+- **2.1.3.** The software estimates the object's position and sends it to the robot at the end of the line. 
 
 ![](https://github.com/zohrehRezaei/RecycleIT-A/blob/patch-1/wiki_images/diagram.png)
 ## 2.2 User characteristics
