@@ -13,6 +13,10 @@ The scope of this document is as follows:<br/>
 
 # 2 Overall description
 ## 2.1 Product perspective
+### 2.1.1. This software is an independent component.
+### 2.1.2. **RecycleIT-B** must be able to interact with the camera at the beginning of the line. The software should be able to process different image formats.   
+### 2.1.3. The software detects the object's center of mass and sends it to the robot at the end of the line. 
+ 
 ## 2.2 User characteristics
 ## 2.3 Constraints
 ## 2.4 Assumptions and dependencies
