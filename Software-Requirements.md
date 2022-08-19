@@ -13,28 +13,28 @@ The scope of this document is as follows:<br/>
 
 # 2 Overall description
 ## 2.1 Product perspective
-- **2.1.1.** **RecycleIT-B** is an independent software.
-- **2.1.2.** The software must be able to interact with the camera at the beginning of the line. it should be able to process different image formats.   
-- **2.1.3.** The software estimates the object's position and sends it to the robot at the end of the line. 
+- **2.1.1** **RecycleIT-B** is an independent software.
+- **2.1.2** The software must be able to interact with the camera at the beginning of the line. it should be able to process different image formats.   
+- **2.1.3** The software estimates the object's position and sends it to the robot at the end of the line. 
 
 ![](https://github.com/zohrehRezaei/RecycleIT-A/blob/patch-1/wiki_images/diagram.png)
 ## 2.2 User characteristics
-- **2.2.1.** The user of the software is a technical operator who monitors classification process by getting general reports.
+- **2.2.1** The user of the software is a technical operator who monitors classification process by getting general reports.
 
 ## 2.3 Constraints
-- **2.3.1.** An Nvidia Jetson board Nano, 2GB RAM is available. 
+- **2.3.1** An Nvidia Jetson board Nano, 2GB RAM is available. 
 ## 2.4 Assumptions and dependencies
 
 # 3 Specific requirements
 ## 3.1 External interface requirements
 ## 3.2 Functional requirements
-### 3.2.1 Functional requirement 1
+- **3.2.1** 
 
 ## 3.3 Non-Functional requirements
 ## 3.4 Performance requirements
 - **3.4.1** We want at least 95% accuracy for all type of classification.
 - **3.4.2** It should also have at least 98% precision on PET type.
-
+- **3.4.3** It should classify objects at least with the rate of 10 Hz.
 ## 3.5 Design constraints
 ## 3.6 Software system attributes
 ## 3.7 Other requirements
