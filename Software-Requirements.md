@@ -22,6 +22,7 @@ The scope of this document is as follows:<br/>
 - **2.2.1.** The user of the software is a technical operator who monitors classification process by getting general reports.
 
 ## 2.3 Constraints
+- **2.3.1.** An Nvidia Jetson board Nano, 2GB RAM is available. 
 ## 2.4 Assumptions and dependencies
 
 # 3 Specific requirements
