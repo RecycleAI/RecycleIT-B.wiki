@@ -28,9 +28,11 @@ The scope of this document is as follows:<br/>
 # 3 Specific requirements
 ## 3.1 External interface requirements
 ## 3.2 Functional requirements
-- **3.2.1** Data need to be labeled because supervised models need labels; a statistical metric for evaluation is needed, for measurement a tool, checks if the data are labeled correctly.
-- **3.2.2** We need a automatic labeling tool; labeling manually is too time consuming and expensive. also we need a metric maybe a random manually check system.
-- **3.2.3**
+- **3.2.1** Data need to be labeled because supervised models need labels; a statistical metric for evaluation is needed, and for measurement a tool, checks if the data are labeled correctly.
+- **3.2.2** We need an automatic labeling tool; labeling manually is too time-consuming and expensive. also, we need a metric maybe a random manually check system.
+- **3.2.3** Center point of each object needs to be predicted in a 2D position metric by a detection algorithm; the center points are necessary for kicking the wastes out of line.
+- **3.2.4** Data augmentation is an important part of data handling, it helps us increase the amount of data and is needed to reduce the variance of the system. ( prevents overfitting)
+- **3.2.5** An automated analyzing system is required for recognizing items our model is most confused about them and other plots for overall performance on the whole classes and each one.
 ## 3.3 Non-Functional requirements
 ## 3.4 Performance requirements
 - **3.4.1** We want at least 95% accuracy for all type of classification.
