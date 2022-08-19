@@ -28,8 +28,9 @@ The scope of this document is as follows:<br/>
 # 3 Specific requirements
 ## 3.1 External interface requirements
 ## 3.2 Functional requirements
-- **3.2.1** 
-
+- **3.2.1** Data need to be labeled because supervised models need labels; a statistical metric for evaluation is needed, for measurement a tool, checks if the data are labeled correctly.
+- **3.2.2** We need a automatic labeling tool; labeling manually is too time consuming and expensive. also we need a metric maybe a random manually check system.
+- **3.2.3**
 ## 3.3 Non-Functional requirements
 ## 3.4 Performance requirements
 - **3.4.1** We want at least 95% accuracy for all type of classification.
