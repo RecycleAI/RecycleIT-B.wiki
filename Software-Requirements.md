@@ -38,7 +38,7 @@ The scope of this document is as follows:<br/>
 - **3.2.8** Anomaly detector has to detect anomalous shapes either for training and inference. sensitivity seems the most appropriate metric for this task because any mistake done to huge disadvantages.
 - **3.2.9** For better result from model training, image generator has to generate valid images; validity in this case is defined as true color space, size and format. an unit test is required for measurement.
 - **3.2.10** An image enhacer is required in this project; this tool normalize every image based on histogram obtained from all dataset.
-- **3.2.11** An artificial stream of waste images is needed for simulating factory enviroment. the frequency of stream should have the ability to change by user; although base frequency is 10Hz based on softwere specification.
+- **3.2.11** An artificial stream of waste images is needed for simulating factory enviroment. the frequency of stream should have the ability to change by user; actually base frequency is 10Hz based on softwere specification.
 ## 3.3 Non-Functional requirements
 ## 3.4 Performance requirements
 - **3.4.1** We want at least 95% accuracy for all types of classification.
