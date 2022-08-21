@@ -46,7 +46,7 @@ The developed system complies with the **ISO 25010** software quality standards 
 - **3.3.3** **Maintainability:** RecycleAI should be easily  modified to correct faults, improve performance or other attributes, or adapt to a changed environment
 - **3.3.4** **Scalability:** RecycleAI should have the ability to increase or decrease the capacity of the system in response to changing demands.
 - **3.3.5** **Retrainability:** RecycleAI should have the ability to re-run the process that generated the previously selected model on a new training set of data.
-- **3.3.6** **Testability:** RecycleAI should have the ability of the system to support testing by offering relevant information or ensuring the visibility of failures.
+- **3.3.6** **Testability:** RecycleAI should have the ability to support testing by offering relevant information or ensuring the visibility of failures.
 - **3.3.7** **Portability:** RecycleAI should have the ability to transfer as an embedded system from one environment to another.
 ## 3.4 Performance requirements
 - **3.4.1** We want at least 95% accuracy for all types of classification.
