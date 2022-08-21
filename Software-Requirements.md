@@ -36,10 +36,10 @@ The scope of this document is as follows:<br/>
 - **3.2.5** An automated analyzing system is required for recognizing items with which our model is most confused about them; also we need other plots for overall performance on the whole classes and each one.
 - **3.2.6** In the classifier part of the project we need a particular monitor for detecting misclassification.
 - **3.2.7** Pre-defined deep neural architectures should be recognized and based on the amount of data and the project's processing capacity we can use pre-trained versions or train them from scratch. 
-- **3.2.8** Anomaly detector has to detect anomalous shapes either for training or inference. sensitivity seems the most appropriate metric for this task because any mistake is done to huge disadvantages.
+- **3.2.8** Anomaly detector has to detect abnormal shapes either for training or inference. sensitivity seems the most appropriate metric for this task because any mistake is done to huge disadvantages.
 - **3.2.9** For better results from model training, the image generator has to generate valid images; validity in this case is defined as true color space, size, and format. a unit test is required for measurement.
-- **3.2.10** An image enhancer is required in this project; this tool normalizes every image based on histogram obtained from all dataset.
-- **3.2.11** An artificial stream of waste images is needed for simulating the factory environment. the frequency of the stream should have the ability to change by the user; actually base frequency is 10Hz based on software specification.
+- **3.2.10** An image enhancer is required in this project; this tool normalizes every image based on a histogram obtained from the whole dataset.
+- **3.2.11** An artificial stream of waste images is needed for simulating the factory environment. the frequency of the stream should have the ability to change by the user; the base frequency is 10Hz based on software specification.
 ## 3.3 non-Functional requirements
 The developed system complies with the **ISO 25010** software quality standards in terms of the following factors:
 - **3.3.1** **Correctness:** Output accuracy of RecycleIT should match the expectations outlined in the requirements.
