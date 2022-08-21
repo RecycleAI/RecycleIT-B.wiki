@@ -39,7 +39,7 @@ The scope of this document is as follows:<br/>
 - **3.2.9** For better result from model training, image generator has to generate valid images; validity in this case is defined as true color space, size and format. an unit test is required for measurement.
 - **3.2.10** An image enhacer is required in this project; this tool normalize every image based on histogram obtained from all dataset.
 - **3.2.11** An artificial stream of waste images is needed for simulating factory enviroment. the frequency of stream should have the ability to change by user; actually base frequency is 10Hz based on softwere specification.
-## 3.3 Non-Functional requirements
+## 3.3 non-Functional requirements
 The developed system complies with the **ISO 25010** software quality standards in terms of the following factors:
 - **3.3.1** **Correctness:** Output accuracy of RecycleAI should match the expectations outlined in the requirements.
 - **3.3.2** **Reliability:** RecycleAI should perform without failure for a specific number of uses or amount of time.
