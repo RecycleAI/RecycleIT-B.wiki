@@ -24,7 +24,8 @@ The scope of this document is as follows:<br/>
 ## 2.3 Constraints
 - **2.3.1** An Nvidia Jetson board Nano, 2GB RAM is available. 
 ## 2.4 Assumptions and dependencies
-
+- **2.4.1** Wastes images can be intact or deformed.
+- **2.4.2** The camera takes pictures from the top view of the line.
 # 3 Specific requirements
 ## 3.1 External interface requirements
 ## 3.2 Functional requirements
