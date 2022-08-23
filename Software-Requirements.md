@@ -10,7 +10,7 @@ The scope of this document is as follows:<br/>
 - **1.2.3** Will not impose additional constraints on the software.
 
 ## 1.3 Definitions
-- **1.3.1** **Data:** RecycleIT uses waste images in a recycling factory to make decisions. These images have label of color and material in training phase.
+- **1.3.1** **Data:** RecycleIT uses waste images in a recycling factory to classify them based on color and material.
 - **1.3.2** **Label:** Information about the color and material of wastes that assigned to output classes.
 - **1.3.3** **Monitor:** The process of checking system performance using real-time plots. 
 - **1.3.4** **Accuracy:** The percentage of correctly labeled wastes out of all inputs.
