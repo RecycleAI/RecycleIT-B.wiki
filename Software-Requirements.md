@@ -10,6 +10,11 @@ The scope of this document is as follows:<br/>
 - **1.2.3** Will not impose additional constraints on the software.
 
 ## 1.3 Definitions
+- **1.3.1** **Data:** RecycleIT uses waste images in a recycling factory to make decisions. These images have label of color and material in training phase.
+- **1.3.2** **Label:** Information about the color and material of wastes that assigned to output classes.
+- **1.3.3** **Monitor:** The process of checking system performance using real-time plots. 
+- **1.3.4** **Accuracy:** The percentage of correctly labeled wastes out of all inputs.
+- **1.3.5** **Classification Rate:** Number of labeled objects in one second time interval.
 
 # 2 Overall description
 ## 2.1 Product perspective
@@ -55,6 +60,4 @@ The developed system complies with the **ISO 25010** software quality standards 
 - **3.4.1** We want at least 95% accuracy for all types of classification.
 - **3.4.2** It should also have at least 98% precision on PET type.
 - **3.4.3** It should classify objects at least with the rate of 10 Hz.
-## 3.5 Design constraints
-## 3.6 Software system attributes
-## 3.7 Other requirements
+
