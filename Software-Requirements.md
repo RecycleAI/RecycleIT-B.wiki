@@ -24,7 +24,7 @@ The scope of this document is as follows:<br/>
 
 ![](https://github.com/zohrehRezaei/RecycleIT-A/blob/patch-1/wiki_images/diagram.png)
 ## 2.2 User characteristics
-- **2.2.1** The software user is a technical operator who monitors the classification process by getting general reports.
+- **2.2.1** The software user is a technical operator who monitors classification process by getting general reports.
 
 ## 2.3 Constraints
 - **2.3.1** An Nvidia Jetson board Nano(2GB RAM) is available. 
@@ -32,8 +32,7 @@ The scope of this document is as follows:<br/>
 - **2.4.1** Wastes images can be intact or deformed.
 - **2.4.2** The camera takes pictures from the top view of the line.
 # 3 Specific requirements
-## 3.1 External interface requirements
-## 3.2 Functional requirements
+## 3.1 Functional requirements
 - **3.2.1** Data need to be labeled because supervised models need labels; a statistical metric for evaluation is needed, and for measurement a tool, checks if the data are labeled correctly.
 - **3.2.2** We need an automatic labeling tool; labeling manually is too time-consuming and expensive. also, we need a metric maybe a random manually check system.
 - **3.2.3** Center point of each object needs to be predicted in a 2D position metric by a detection algorithm; the center points are necessary for kicking the wastes out of line.
@@ -47,7 +46,7 @@ The scope of this document is as follows:<br/>
 - **3.2.11** An artificial stream of waste images is needed for simulating the factory environment. the frequency of the stream should have the ability to change by the user; the base frequency is 10Hz based on software specification.
 - **3.2.12** we need background modifier(GAN)to have the same background for all data
 - **3.12.13**wew need image extractor to extract good picture from any where(if telegrom bot doesnt exist)
-## 3.3 non-Functional requirements
+## 3.2 non-Functional requirements
 The developed system complies with the **ISO 25010** software quality standards in terms of the following factors:
 - **3.3.1** **Correctness:** Output accuracy of RecycleIT should match the expectations outlined in functional requirements.
 - **3.3.2** **Reliability:** RecycleIT should perform without failure for a specific number of uses or amount of time.
