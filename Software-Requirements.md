@@ -40,6 +40,8 @@ The scope of this document is as follows:<br/>
 - **3.2.9** For better results from model training, the image generator has to generate valid images; validity in this case is defined as true color space, size, and format. a unit test is required for measurement.
 - **3.2.10** An image enhancer is required in this project; this tool normalizes every image based on a histogram obtained from the whole dataset.
 - **3.2.11** An artificial stream of waste images is needed for simulating the factory environment. the frequency of the stream should have the ability to change by the user; the base frequency is 10Hz based on software specification.
+- **3.2.12** we need background modifier(GAN)to have the same background for all data
+- **3.12.13**wew need image extractor to extract good picture from any where(if telegrom bot doesnt exist)
 ## 3.3 non-Functional requirements
 The developed system complies with the **ISO 25010** software quality standards in terms of the following factors:
 - **3.3.1** **Correctness:** Output accuracy of RecycleIT should match the expectations outlined in functional requirements.
